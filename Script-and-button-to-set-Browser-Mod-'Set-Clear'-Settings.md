@@ -262,7 +262,7 @@ description: ""
 ```
 
 ## Example buttons
-Example buttons will run using `script.browser_mod_settings_script`. If you changed the alias of the script you will need to update accordingly. The `action:` can be used whether actions are supported, including Browser Mod popups.
+The example buttons use a Browser Mod _[browser call](https://github.com/dcapslock/hass-browser_mod/blob/master/documentation/services.md#a-note-about-targets)_ passing `browser_id: THIS` which will set/clear settings for the current browser. Example buttons will run using `script.browser_mod_settings_script`. If you changed the alias of the script you will need to update accordingly. The `action:` can be used whether actions are supported, including Browser Mod popups.
 ### Hide sidebar and header
 ```yaml
 show_name: true
