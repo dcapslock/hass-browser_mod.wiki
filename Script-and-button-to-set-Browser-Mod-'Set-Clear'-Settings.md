@@ -2,7 +2,7 @@ This Wiki article is in response to a feature request (https://github.com/thomas
 
 # Script and button to set Browser Mod 'Set/Clear' Settings
 
-The script takes advantage of the `setSettings(type, target, settings)` javascript function that is part of the mechanism used by Browser Mod Frontend settings panel. This script has been tested to make sure correct javascript code is run. If incorrect code or parameters are send to the function it may not work or even have unintended consequences.
+The script takes advantage of the `setSettings(type, target, settings)` javascript function that is part of the mechanism used by Browser Mod Frontend settings panel. This script has been tested to make sure correct javascript code is run. If incorrect code or parameters are sent to the function it may not work or even have unintended consequences.
 
 The script below allows for setting and clearnig the following Browser Mod settings. 
 - Hide sidebar
@@ -10,11 +10,11 @@ The script below allows for setting and clearnig the following Browser Mod setti
 - Hide interaction icon
 - Save screen state (available v2.3.6 and onwards)
 
-Setting and clearing can be targetted to Globally, Browsers and Users. Calling the script via a Browser Mod _[browser call](https://github.com/dcapslock/hass-browser_mod/blob/master/documentation/services.md#a-note-about-targets)_ allows to target the current browser passing `THIS` as `browser_id`. See the examples at the end of this Wiki article for actions using this method.
+Setting and clearing can be targetted to Browsers, Users or Globally. Calling the script via a Browser Mod _[browser call](https://github.com/dcapslock/hass-browser_mod/blob/master/documentation/services.md#a-note-about-targets)_ allows to target the current browser passing `THIS` as `browser_id`. See the examples at the end of this Wiki article for actions using this method.
 
 The script takes the following parameters. Home Assistant UI selectors are available when setting up with UI. Note:
 - Full description in table below
-- When run, the script will send a notification to each target with an action button to `Reload`. Releoad is not automatic.
+- When run, the script will send a notification to each target with an action button to `Reload`. Reload is not automatic. Generally hide settings will not need a reload, but clear will for sidebar and header as these DOM elements are actually deleted when hidden so cannot be reinstatetd without a reload of the browser.
 - Square brackets `[ ]` indicate that a parameter is optional and can be omitted.
 
 ```yaml
