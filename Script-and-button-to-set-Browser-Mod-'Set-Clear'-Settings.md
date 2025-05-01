@@ -290,7 +290,7 @@ type: button
 tap_action:
   action: fire-dom-event
   browser_mod:
-    service: script.browser_mod_hide_settings_script
+    service: script.browser_mod_settings_script
     data:
       settings:
         - hideSidebar
